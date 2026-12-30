@@ -1,0 +1,147 @@
+{
+  "standard": "NMFTA NMFC Docket 2025-1 13-Tier Density Scale",
+  "effectiveDate": "2025-07-19",
+  "tierCount": 13,
+  "constants": {
+    "cubicInchesPerCubicFoot": 1728,
+    "kgToLb": 2.2046226218,
+    "cmPerInch": 2.54,
+    "criticalBoundaryThresholdPcf": 0.35
+  },
+  "validFreightClasses": [
+    50, 55, 60, 65, 70, 77.5, 85, 92.5, 100, 110, 125, 150, 175, 200, 250, 300, 400, 500
+  ],
+  "disclaimer": "Estimate only — confirm official NMFC item and sub with your carrier or NMFTA ClassIT+ before tender.",
+  "tiers": [
+    {
+      "subNumber": 1,
+      "subLabel": "Sub 1",
+      "minPcfInclusive": 0,
+      "maxPcfExclusive": 1,
+      "pcfRangeLabel": "Less than 1",
+      "freightClass": 400,
+      "changedIn2025": false,
+      "typicalExamples": "Ping-pong balls, expanded foam packaging, ultra-light hollow plastics"
+    },
+    {
+      "subNumber": 2,
+      "subLabel": "Sub 2",
+      "minPcfInclusive": 1,
+      "maxPcfExclusive": 2,
+      "pcfRangeLabel": "1 but less than 2",
+      "freightClass": 300,
+      "changedIn2025": false,
+      "typicalExamples": "Assembled light cabinetry, hollow plastic displays, insulation batts"
+    },
+    {
+      "subNumber": 3,
+      "subLabel": "Sub 3",
+      "minPcfInclusive": 2,
+      "maxPcfExclusive": 4,
+      "pcfRangeLabel": "2 but less than 4",
+      "freightClass": 250,
+      "changedIn2025": false,
+      "typicalExamples": "Assembled wooden chairs, mattresses, light lampshades & empty bins"
+    },
+    {
+      "subNumber": 4,
+      "subLabel": "Sub 4",
+      "minPcfInclusive": 4,
+      "maxPcfExclusive": 6,
+      "pcfRangeLabel": "4 but less than 6",
+      "freightClass": 175,
+      "changedIn2025": false,
+      "typicalExamples": "Assembled furniture, bulky auto body panels, paper towels & tissue"
+    },
+    {
+      "subNumber": 5,
+      "subLabel": "Sub 5",
+      "minPcfInclusive": 6,
+      "maxPcfExclusive": 8,
+      "pcfRangeLabel": "6 but less than 8",
+      "freightClass": 125,
+      "changedIn2025": false,
+      "typicalExamples": "Small appliances, commercial light fixtures, cartoned apparel"
+    },
+    {
+      "subNumber": 6,
+      "subLabel": "Sub 6",
+      "minPcfInclusive": 8,
+      "maxPcfExclusive": 10,
+      "pcfRangeLabel": "8 but less than 10",
+      "freightClass": 100,
+      "changedIn2025": false,
+      "typicalExamples": "Boxed consumer electronics, tires, lab equipment, boat covers"
+    },
+    {
+      "subNumber": 7,
+      "subLabel": "Sub 7",
+      "minPcfInclusive": 10,
+      "maxPcfExclusive": 12,
+      "pcfRangeLabel": "10 but less than 12",
+      "freightClass": 92.5,
+      "changedIn2025": false,
+      "typicalExamples": "Packaged computers/monitors, sporting goods, crated commercial HVAC"
+    },
+    {
+      "subNumber": 8,
+      "subLabel": "Sub 8",
+      "minPcfInclusive": 12,
+      "maxPcfExclusive": 15,
+      "pcfRangeLabel": "12 but less than 15",
+      "freightClass": 85,
+      "changedIn2025": false,
+      "typicalExamples": "Boxed machinery, cast iron stoves, auto transmissions, KD furniture"
+    },
+    {
+      "subNumber": 9,
+      "subLabel": "Sub 9",
+      "minPcfInclusive": 15,
+      "maxPcfExclusive": 22.5,
+      "pcfRangeLabel": "15 but less than 22.5",
+      "freightClass": 70,
+      "changedIn2025": false,
+      "typicalExamples": "Packaged dry food, hand/power tools, auto brake parts, glass bottles"
+    },
+    {
+      "subNumber": 10,
+      "subLabel": "Sub 10",
+      "minPcfInclusive": 22.5,
+      "maxPcfExclusive": 30,
+      "pcfRangeLabel": "22.5 but less than 30",
+      "freightClass": 65,
+      "changedIn2025": false,
+      "typicalExamples": "Palletized books, bottled beverages, industrial motors & pumps"
+    },
+    {
+      "subNumber": 11,
+      "subLabel": "Sub 11",
+      "minPcfInclusive": 30,
+      "maxPcfExclusive": 35,
+      "pcfRangeLabel": "30 but less than 35",
+      "freightClass": 60,
+      "changedIn2025": true,
+      "typicalExamples": "Palletized printing paper, dense auto castings, boxed flooring"
+    },
+    {
+      "subNumber": 12,
+      "subLabel": "Sub 12",
+      "minPcfInclusive": 35,
+      "maxPcfExclusive": 50,
+      "pcfRangeLabel": "35 but less than 50",
+      "freightClass": 55,
+      "changedIn2025": true,
+      "typicalExamples": "Ceramic tile, bagged mortar, boxed steel hardware & pipe fittings"
+    },
+    {
+      "subNumber": 13,
+      "subLabel": "Sub 13",
+      "minPcfInclusive": 50,
+      "maxPcfExclusive": null,
+      "pcfRangeLabel": "50 or greater",
+      "freightClass": 50,
+      "changedIn2025": true,
+      "typicalExamples": "Steel fasteners, metal bar stock, stone slabs, dense fittings"
+    }
+  ]
+}
