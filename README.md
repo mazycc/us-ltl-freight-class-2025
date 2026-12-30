@@ -120,6 +120,15 @@ npm test
 
 ---
 
+## 6-Page Quick Reference Guide (PDF)
+
+Download the printable **US LTL Bill of Lading & NMFC Docket 2025-1 Quick Reference (2026 Edition)** — covers Straight vs. VICS BOL selection, the 13-tier Docket 2025-1 density table, 4×6 Code 128B label specs, and a pre-dispatch dock audit checklist:
+
+- Browse in repo: [`docs/US_LTL_BOL_and_NMFC_2025_Quick_Reference.pdf`](./docs/US_LTL_BOL_and_NMFC_2025_Quick_Reference.pdf)
+- Direct download: [Latest Release PDF (`v1.0.0`)](https://github.com/mazycc/us-ltl-freight-class-2025/releases/download/v1.0.0/US_LTL_BOL_and_NMFC_2025_Quick_Reference.pdf)
+
+---
+
 ## Browser Tools & References
 
 For dock staff who prefer a browser-local visual workflow (multi-pallet height-savings analysis, printable US Letter BOL PDFs, or scannable ISO/IEC 15417 Code 128B barcodes without running a CLI):
